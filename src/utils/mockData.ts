@@ -91,11 +91,11 @@ export const generateMockStaff = (count: number): HumanResource[] => {
 };
 
 export const generateMockCustomers = (count: number): Customer[] => {
-  const firstNames = ['Aisha', 'Moses', 'Grace', 'Samuel', 'Esther', 'Daniel', 'Rebecca', 'Joseph', 'Sarah', 'Emmanuel'];
+  const firstNames = ['Nakato', 'Wasswa', 'Kato', 'Nabirye', 'Ssemakula', 'Nalubega', 'Namuli', 'Mukasa', 'Namatovu', 'Kiprotich'];
   const lastNames = ['John', 'Mary', 'Peter', 'Grace', 'Paul', 'Ruth', 'David', 'Sarah', 'James', 'Rebecca'];
   const cities = ['Kampala', 'Entebbe', 'Jinja', 'Mbarara', 'Gulu'];
   const contractLengths = ['3 months', '6 months', '1 year', '2 years'];
-  const nurses = ['Nakato John', 'Wasswa Peter', 'Nabirye Grace', 'Kato Paul', 'Nalubega Ruth'];
+  const nurses = ['Nakato John', 'Wasswa Peter', 'Nabirye Grace', 'Kato Paul', 'Nalubega Ruth', 'Namuli Mary', 'Mukasa David', 'Namatovu Sarah', 'Kiprotich James', 'Ssemakula Rebecca'];
 
   return Array.from({ length: count }, (_, index) => {
     const firstName = firstNames[Math.floor(Math.random() * firstNames.length)];
